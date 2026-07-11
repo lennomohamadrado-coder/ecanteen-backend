@@ -1,0 +1,5 @@
+# Sembunyikan folder library yang berat
+node_modules/
+
+# Sembunyikan kunci rahasia database MongoDB
+.env
